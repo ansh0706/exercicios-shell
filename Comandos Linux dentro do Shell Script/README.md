@@ -17,7 +17,7 @@ Script que aceita um argumento na linha de comando representativo de um caminho 
 * **Comandos principais:** `ls`, `$1`
 
 ### Exercício 6: Contar arquivos de um diretório (`conta_arquivos.sh`)
-Script focado na manipulação e contagem de dados com pipelines (`|`) e substituição de comandos `$(...)`.
+Script focado na manipulação e contagem de dados com pipelines (`|`) e substituição de comandos.
 * **O que faz:** Recebe um diretório como parâmetro e mostra exatamente quantos itens existem dentro dele.
 * **Exemplo de execução:** `./conta_arquivos.sh /etc`
 * **Comandos principais:** `ls`, `wc -l`, `$(...)`
