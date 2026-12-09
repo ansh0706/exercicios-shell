@@ -20,7 +20,7 @@ Script que aceita um argumento na linha de comando representativo de um caminho 
 Script focado na manipulação e contagem de dados com pipelines (`|`) e substituição de comandos.
 * **O que faz:** Recebe um diretório como parâmetro e mostra exatamente quantos itens existem dentro dele.
 * **Exemplo de execução:** `./conta_arquivos.sh /etc`
-* **Comandos principais:** `ls`, `wc -l`, `$(...)`
+* **Comandos principais:** `$(ls $1 | wc -l)`
 
 ### Listagem simples de ficheiros (`lista_arquivos.sh`)
 * **O que faz:** Recebe o caminho de um diretório e lista todos os ficheiros. Inclui a validação prévia para verificar se o diretório existe e devolve um erro elegante caso não exista.
